@@ -28,7 +28,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
 
           <nav
             aria-label={locale === "en" ? "Footer navigation" : "页脚导航"}
-            className="lg:col-span-3 lg:col-start-8"
+            className="lg:col-span-2 lg:col-start-8"
           >
             <p className="text-[var(--type-label)] font-semibold tracking-[0.17em] text-white/40 uppercase">
               {locale === "en" ? "Navigate" : "网站导航"}
@@ -47,7 +47,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             </ul>
           </nav>
 
-          <div className="lg:col-span-3">
+          <div className="lg:col-span-3 lg:col-start-10">
             <p className="text-[var(--type-label)] font-semibold tracking-[0.17em] text-white/40 uppercase">
               {locale === "en" ? "Start a project" : "开始项目"}
             </p>
