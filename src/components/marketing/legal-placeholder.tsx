@@ -47,10 +47,10 @@ export function LegalPlaceholder({ locale, type }: LegalPlaceholderProps) {
         <p className="text-xs font-semibold tracking-[0.18em] text-burgundy uppercase">
           {pageCopy.eyebrow}
         </p>
-        <h1 className="mt-5 max-w-4xl text-[var(--type-h1)] leading-[var(--leading-heading)] font-medium tracking-[-0.05em]">
+        <h1 className="mt-5 max-w-4xl text-[length:var(--type-h1)] leading-[var(--leading-heading)] font-medium tracking-[-0.05em]">
           {pageCopy.title}
         </h1>
-        <p className="mt-7 max-w-2xl text-[var(--type-lead)] leading-[var(--leading-body)] text-muted">
+        <p className="mt-7 max-w-2xl text-[length:var(--type-lead)] leading-[var(--leading-body)] text-muted">
           {pageCopy.description}
         </p>
         <p className="mt-14 max-w-2xl border-t border-line pt-6 text-sm leading-6 text-muted">

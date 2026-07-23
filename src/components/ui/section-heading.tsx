@@ -26,7 +26,7 @@ export function SectionHeading({
     <div className={`max-w-4xl ${className}`}>
       {eyebrow ? (
         <p
-          className={`text-[var(--type-label)] font-semibold tracking-[0.18em] uppercase ${
+          className={`text-[length:var(--type-label)] font-semibold tracking-[0.18em] uppercase ${
             isDark ? "text-copper" : "text-burgundy"
           }`}
         >
@@ -34,7 +34,7 @@ export function SectionHeading({
         </p>
       ) : null}
       <HeadingTag
-        className={`mt-4 text-[var(--type-h2)] leading-[var(--leading-heading)] font-medium tracking-[-0.045em] ${
+        className={`mt-4 text-[length:var(--type-h2)] leading-[var(--leading-heading)] font-medium tracking-[-0.045em] ${
           isDark ? "text-warm-white" : "text-ink"
         }`}
       >
@@ -51,7 +51,7 @@ export function SectionHeading({
       ) : null}
       {description ? (
         <p
-          className={`mt-6 max-w-2xl text-[var(--type-lead)] leading-[var(--leading-body)] ${
+          className={`mt-6 max-w-2xl text-[length:var(--type-lead)] leading-[var(--leading-body)] ${
             isDark ? "text-white/65" : "text-muted"
           }`}
         >

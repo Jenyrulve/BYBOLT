@@ -21,7 +21,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         <div className="grid gap-14 border-b border-white/12 pb-14 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-6">
             <SiteWordmark full locale={locale} tone="light" />
-            <p className="mt-7 max-w-xl text-[var(--type-lead)] leading-[1.55] text-white/62">
+            <p className="mt-7 max-w-xl text-[length:var(--type-lead)] leading-[1.55] text-white/62">
               {siteConfig.brand.description[locale]}
             </p>
           </div>
@@ -30,7 +30,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             aria-label={locale === "en" ? "Footer navigation" : "页脚导航"}
             className="lg:col-span-2 lg:col-start-8"
           >
-            <p className="text-[var(--type-label)] font-semibold tracking-[0.17em] text-white/40 uppercase">
+            <p className="text-[length:var(--type-label)] font-semibold tracking-[0.17em] text-white/40 uppercase">
               {locale === "en" ? "Navigate" : "网站导航"}
             </p>
             <ul className="mt-5 grid grid-cols-2 gap-x-5 gap-y-2 lg:grid-cols-1">
@@ -48,7 +48,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           </nav>
 
           <div className="lg:col-span-3 lg:col-start-10">
-            <p className="text-[var(--type-label)] font-semibold tracking-[0.17em] text-white/40 uppercase">
+            <p className="text-[length:var(--type-label)] font-semibold tracking-[0.17em] text-white/40 uppercase">
               {locale === "en" ? "Start a project" : "开始项目"}
             </p>
             <p className="mt-5 text-sm leading-6 text-white/62">

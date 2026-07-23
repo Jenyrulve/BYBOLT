@@ -40,11 +40,20 @@ export const metadata: Metadata = {
     type: "website",
     title: siteConfig.brand.fullName,
     description: siteConfig.brand.description.en,
+    images: [
+      {
+        alt: "VICHI Nickel Alloy Fastening Systems",
+        height: 907,
+        url: "/og-home.png",
+        width: 1734,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: siteConfig.brand.fullName,
     description: siteConfig.brand.description.en,
+    images: ["/og-home.png"],
   },
 };
 
