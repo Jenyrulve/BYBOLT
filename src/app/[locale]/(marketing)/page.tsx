@@ -41,7 +41,7 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
   const content = homeContent[locale];
 
   return (
-    <main className="flex-1 overflow-hidden">
+    <main className="flex-1 overflow-hidden" id="main-content" tabIndex={-1}>
       {/* 01 — Hero */}
       <section className="relative isolate min-h-[760px] overflow-hidden bg-industrial text-white">
         <Image

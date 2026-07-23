@@ -2,7 +2,11 @@ import Link from "next/link";
 
 export default function NotFound() {
   return (
-    <main className="flex flex-1 items-center justify-center px-5 py-24 text-center">
+    <main
+      className="flex flex-1 items-center justify-center px-5 py-24 text-center"
+      id="main-content"
+      tabIndex={-1}
+    >
       <div>
         <p className="font-mono text-sm text-accent">404</p>
         <h1 className="mt-4 text-4xl font-semibold">Page not found</h1>

@@ -8,7 +8,7 @@ type PageIntroProps = {
 
 export function PageIntro({ eyebrow, title, description }: PageIntroProps) {
   return (
-    <main className="flex-1">
+    <main className="flex-1" id="main-content" tabIndex={-1}>
       <section className="border-b border-line bg-surface py-20 sm:py-28">
         <Container>
           <p className="text-xs font-semibold tracking-[0.22em] text-accent uppercase">

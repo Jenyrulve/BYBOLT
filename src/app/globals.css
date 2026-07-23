@@ -1,47 +1,49 @@
 @import "tailwindcss";
+@import "../styles/tokens.css";
 
-:root {
-  --background: #f4f2ec;
-  --foreground: #171a1d;
-  --surface: #ffffff;
-  --muted: #626a72;
-  --line: #d8d6cf;
-  --accent: #d35f2d;
-  --accent-strong: #a8441d;
-  --industrial: #20272d;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-surface: var(--surface);
-  --color-muted: var(--muted);
-  --color-line: var(--line);
-  --color-accent: var(--accent);
-  --color-accent-strong: var(--accent-strong);
-  --color-industrial: var(--industrial);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 1rem);
+  background: var(--color-ivory);
 }
 
 body {
+  margin: 0;
   min-width: 320px;
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  overflow-x: clip;
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family:
+    var(--font-instrument-sans),
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei",
+    "Noto Sans CJK SC",
+    Arial,
+    Helvetica,
+    sans-serif;
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
 }
 
 a {
   color: inherit;
   text-decoration: none;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
 }
 
 button,
@@ -51,7 +53,68 @@ select {
   font: inherit;
 }
 
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:where(a, button, input, textarea, select, summary):focus-visible {
+  outline: 2px solid var(--color-copper);
+  outline-offset: 4px;
+}
+
+:where(h1, h2, h3) {
+  text-wrap: balance;
+}
+
+:where(p) {
+  text-wrap: pretty;
+}
+
+.font-editorial {
+  font-family:
+    var(--font-cormorant-garamond),
+    "Songti SC",
+    "STSong",
+    Georgia,
+    serif;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: var(--content-gutter);
+  z-index: var(--z-skip-link);
+  transform: translateY(-180%);
+  border: 1px solid var(--color-ink);
+  background: var(--color-warm-white);
+  color: var(--color-ink);
+  padding: 0.75rem 1rem;
+  font-size: var(--type-small);
+  font-weight: 600;
+  transition: transform var(--duration-micro) var(--ease-standard);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
 ::selection {
-  background: var(--accent);
-  color: white;
+  background: var(--color-copper);
+  color: var(--color-warm-white);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

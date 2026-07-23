@@ -3,10 +3,10 @@ import type { Locale } from "@/i18n/config";
 export const homeContent = {
   en: {
     hero: {
-      eyebrow: "built by bolt, made to endure",
+      eyebrow: "Nickel alloy fastening systems",
       title: "Superalloys built for heat, pressure and time.",
       description:
-        "BYBOLT helps international buyers source high-temperature alloy materials with clear specifications, responsive technical support and export-ready documentation.",
+        "VICHI helps international buyers source high-temperature alloy materials with clear specifications, responsive technical support and export-ready documentation.",
       primaryCta: "Explore alloys",
       secondaryCta: "Request a quote",
     },
@@ -20,12 +20,12 @@ export const homeContent = {
       ],
     },
     company: {
-      eyebrow: "About BYBOLT",
+      eyebrow: "About VICHI",
       title: "A focused partner for demanding material requirements",
       description:
-        "BYBOLT is building a buyer-friendly route to high-temperature alloy materials. We connect technical requirements with suitable product forms, documented quality and coordinated international supply.",
+        "VICHI is building a buyer-friendly route to high-temperature alloy materials. We connect technical requirements with suitable product forms, documented quality and coordinated international supply.",
       points: ["Clear material matching", "Practical communication", "Long-term supply thinking"],
-      link: "Learn about BYBOLT",
+      link: "Learn about VICHI",
     },
     products: {
       eyebrow: "Product forms",
@@ -108,15 +108,15 @@ export const homeContent = {
       description:
         "Send your alloy grade, standard, dimensions, quantity or drawing. The RFQ structure is ready for the next implementation phase.",
       primaryCta: "Request a quote",
-      secondaryCta: "Contact BYBOLT",
+      secondaryCta: "Contact VICHI",
     },
   },
   zh: {
     hero: {
-      eyebrow: "built by bolt, made to endure",
+      eyebrow: "镍基合金紧固系统",
       title: "为高温、高压与长期服役而生的高温合金。",
       description:
-        "BYBOLT 面向国际采购客户，以清晰的规格沟通、及时的技术支持和出口文件协同，提供高温合金材料供应服务。",
+        "VICHI 面向国际采购客户，以清晰的规格沟通、及时的技术支持和出口文件协同，提供高温合金材料供应服务。",
       primaryCta: "查看合金产品",
       secondaryCta: "提交询价",
     },
@@ -130,12 +130,12 @@ export const homeContent = {
       ],
     },
     company: {
-      eyebrow: "关于 BYBOLT",
+      eyebrow: "关于 VICHI",
       title: "专注于严苛材料需求的供应伙伴",
       description:
-        "BYBOLT 正在建立一条对采购人员更友好的高温合金供应路径，将技术需求与适合的产品形态、质量文件和国际交付衔接起来。",
+        "VICHI 正在建立一条对采购人员更友好的高温合金供应路径，将技术需求与适合的产品形态、质量文件和国际交付衔接起来。",
       points: ["清晰的材料匹配", "务实高效的沟通", "长期供应思维"],
-      link: "了解 BYBOLT",
+      link: "了解 VICHI",
     },
     products: {
       eyebrow: "产品形态",
@@ -214,7 +214,7 @@ export const homeContent = {
       title: "把高温挑战交给我们，一起明确材料路径。",
       description: "发送合金牌号、标准、尺寸、数量或图纸。RFQ 系统将在下一阶段正式接入。",
       primaryCta: "提交询价",
-      secondaryCta: "联系 BYBOLT",
+      secondaryCta: "联系 VICHI",
     },
   },
 } satisfies Record<Locale, object>;

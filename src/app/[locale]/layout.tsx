@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Cormorant_Garamond, Instrument_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 
@@ -10,34 +10,41 @@ import { isLocale, locales } from "@/i18n/config";
 
 import "../globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const instrumentSans = Instrument_Sans({
+  display: "swap",
+  fallback: ["Arial", "sans-serif"],
+  preload: true,
   subsets: ["latin"],
+  variable: "--font-instrument-sans",
+  weight: "variable",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const cormorantGaramond = Cormorant_Garamond({
+  display: "swap",
+  fallback: ["Georgia", "serif"],
+  preload: true,
   subsets: ["latin"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant-garamond",
+  weight: "variable",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   title: {
-    default: siteConfig.workingName,
-    template: `%s | ${siteConfig.workingName}`,
+    default: siteConfig.brand.fullName,
+    template: `%s | ${siteConfig.brand.name}`,
   },
-  description: siteConfig.description,
+  description: siteConfig.brand.description.en,
   openGraph: {
     type: "website",
-    title: siteConfig.workingName,
-    description: siteConfig.slogan,
-    images: [{ url: "/og.jpg", width: 1731, height: 909, alt: "BYBOLT" }],
+    title: siteConfig.brand.fullName,
+    description: siteConfig.brand.description.en,
   },
   twitter: {
     card: "summary_large_image",
-    title: siteConfig.workingName,
-    description: siteConfig.slogan,
-    images: ["/og.jpg"],
+    title: siteConfig.brand.fullName,
+    description: siteConfig.brand.description.en,
   },
 };
 
@@ -59,8 +66,14 @@ export default async function LocaleLayout({
   }
 
   return (
-    <html lang={locale} className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html
+      lang={locale === "zh" ? "zh-CN" : "en"}
+      className={`${instrumentSans.variable} ${cormorantGaramond.variable}`}
+    >
       <body className="flex min-h-screen flex-col">
+        <a className="skip-link" href="#main-content">
+          {locale === "en" ? "Skip to main content" : "跳至主要内容"}
+        </a>
         <SiteHeader locale={locale} />
         {children}
         <SiteFooter locale={locale} />
